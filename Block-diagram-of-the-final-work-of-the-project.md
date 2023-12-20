@@ -1,0 +1,1 @@
+![Block diagram](https://github.com/DevDrift/investment-game/blob/main/Investment-game.png)
