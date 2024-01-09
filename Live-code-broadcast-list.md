@@ -3,3 +3,4 @@
 3. [Choosing a storage system](https://www.twitch.tv/videos/2010132187)
 4. [**bbolt** storage system (Key | Value)](https://www.twitch.tv/videos/2014319793)
 5. [Function, player balance changes](https://www.twitch.tv/videos/2015245389)
+6. [Purchasing an asset and debiting funds from the user’s balance](https://www.twitch.tv/videos/2016148407)
