@@ -4,3 +4,5 @@
 ### Players
 <img width="755" alt="Investment-gama | players database" src="https://github.com/DevDrift/investment-game/assets/19922232/302cfdd0-0239-47cb-8943-fd9e4df7fde6">
 
+### Balances
+<img width="788" alt="Investment-gama | balances database" src="https://github.com/DevDrift/investment-game/assets/19922232/1c50394f-442b-4b43-b075-5070dc1947ee">
