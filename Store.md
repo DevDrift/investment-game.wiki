@@ -1,1 +1,2 @@
-Store
+### Assets
+<img width="741" alt="Investment-gama | asset database" src="https://github.com/DevDrift/investment-game/assets/19922232/791ebb59-21f2-4e4e-a7d2-5f635c55458d">
