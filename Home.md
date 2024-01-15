@@ -6,3 +6,4 @@
 6. [Purchasing an asset and debiting funds from the user’s balance](https://www.twitch.tv/videos/2016148407)
 7. [Creating an auction and basic operations](https://www.twitch.tv/videos/2027488809)
 8. [Bid structure and what is a secret auction type](https://www.twitch.tv/videos/2029068395)
+9. [Checking the uniqueness of bids](https://www.twitch.tv/videos/2030021040)
