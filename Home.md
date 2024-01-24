@@ -7,3 +7,4 @@
 7. [Creating an auction and basic operations](https://www.twitch.tv/videos/2027488809)
 8. [Bid structure and what is a secret auction type](https://www.twitch.tv/videos/2029068395)
 9. [Checking the uniqueness of bids](https://www.twitch.tv/videos/2030021040)
+10. [Closing the auction part 1](https://www.twitch.tv/videos/2041996622)
