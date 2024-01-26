@@ -9,3 +9,4 @@
 9. [Checking the uniqueness of bids](https://www.twitch.tv/videos/2030021040)
 10. [Closing the auction part 1](https://www.twitch.tv/videos/2041996622)
 11. [Answers on questions](https://www.twitch.tv/videos/2042995702)
+12. [Testing Auction Closing](https://www.twitch.tv/videos/2043889927)
