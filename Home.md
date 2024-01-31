@@ -10,3 +10,4 @@
 10. [Closing the auction part 1](https://www.twitch.tv/videos/2041996622)
 11. [Answers on questions](https://www.twitch.tv/videos/2042995702)
 12. [Testing Auction Closing](https://www.twitch.tv/videos/2043889927)
+13. [**Cron**. Setting up a schedule](https://www.twitch.tv/videos/2048870786)
