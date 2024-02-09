@@ -1,5 +1,6 @@
-1. [Create block diagram](https://www.twitch.tv/videos/2008401616)
-2. [What are modules, packages and utilities](https://www.twitch.tv/videos/2009284329)
+[![Project architecture](https://img.youtube.com/vi/NCFTf1MlohM/hqdefault.jpg)](https://youtu.be/NCFTf1MlohM? "Архитектура проекта | Investment game | Live Code | Golang")
+[![What are modules, packages and utilities](https://img.youtube.com/vi/KW-BUukqifE/hqdefault.jpg)](https://youtu.be/KW-BUukqifE? "Модули и задачи проекта | Investment game | Live Code | Golang")
+
 3. [Choosing a storage system](https://www.twitch.tv/videos/2010132187)
 4. [**bbolt** storage system (Key | Value)](https://www.twitch.tv/videos/2014319793)
 5. [Function, player balance changes](https://www.twitch.tv/videos/2015245389)
