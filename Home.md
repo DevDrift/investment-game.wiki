@@ -1,14 +1,8 @@
 [![Project architecture](https://img.youtube.com/vi/NCFTf1MlohM/hqdefault.jpg)](https://youtu.be/NCFTf1MlohM? "Архитектура проекта | Investment game | Live Code | Golang")
 [![What are modules, packages and utilities](https://img.youtube.com/vi/KW-BUukqifE/hqdefault.jpg)](https://youtu.be/KW-BUukqifE? "Модули и задачи проекта | Investment game | Live Code | Golang")
+[![Choosing a storage system](https://img.youtube.com/vi/nw7psWXFeTg/hqdefault.jpg)](https://youtu.be/nw7psWXFeTg? "Система хранения данных | Investment game | Live Code | Golang")
+[![Random asset generator](https://img.youtube.com/vi/jKrgJnKiWxY/hqdefault.jpg)](https://youtu.be/jKrgJnKiWxY? "Рандомный генератор актива | Investment game | Live Code | Golang")
+[![CRUD operations asset](https://img.youtube.com/vi/3eCdKL1xKtw/hqdefault.jpg)](https://youtu.be/3eCdKL1xKtw? "CRUD операции | Investment game | Live Code | Golang")
 
-3. [Choosing a storage system](https://www.twitch.tv/videos/2010132187)
-4. [**bbolt** storage system (Key | Value)](https://www.twitch.tv/videos/2014319793)
-5. [Function, player balance changes](https://www.twitch.tv/videos/2015245389)
-6. [Purchasing an asset and debiting funds from the user’s balance](https://www.twitch.tv/videos/2016148407)
-7. [Creating an auction and basic operations](https://www.twitch.tv/videos/2027488809)
-8. [Bid structure and what is a secret auction type](https://www.twitch.tv/videos/2029068395)
-9. [Checking the uniqueness of bids](https://www.twitch.tv/videos/2030021040)
-10. [Closing the auction part 1](https://www.twitch.tv/videos/2041996622)
-11. [Answers on questions](https://www.twitch.tv/videos/2042995702)
-12. [Testing Auction Closing](https://www.twitch.tv/videos/2043889927)
-13. [**Cron** setting up a schedule](https://www.twitch.tv/videos/2048870786)
+
+
