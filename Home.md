@@ -16,6 +16,7 @@ Welcome to the WIKI page here you can find all broadcasts with timeline
 [![Auction](https://img.youtube.com/vi/THxJnC3oVo4/maxresdefault.jpg)](https://youtu.be/THxJnC3oVo4? "Аукцион | Investment game | Live Code | Golang")
 ## 8. Bids and secret auction type
 [![Bids and secret auction type](https://img.youtube.com/vi/D6NSU7hm1Bo/maxresdefault.jpg)](https://youtu.be/D6NSU7hm1Bo? "Ставки и секретный тип аукциона | Investment game | Live Code | Golang")
-
+## 9. Unique bids from auction participants
+[![Unique bids from auction participants](https://img.youtube.com/vi/7vJMJTEbkRc/maxresdefault.jpg)](https://youtu.be/7vJMJTEbkRc? "Уникальные ставки | Investment game | Live Code | Golang")
 
 
